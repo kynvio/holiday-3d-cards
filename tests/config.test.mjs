@@ -18,7 +18,7 @@ test('six independent scene definitions each own six local upgrade slots and tra
    for(const lang of ['en','zh'])for(const key of ['nameKey','capabilityKey','deliverableKey','ctaKey','promptKey'])assert(t(lang,gift[key]).trim());
    const url=new URL(gift.cta);assert.equal(url.origin,brand.origin);assert.equal(url.searchParams.get('utm_source'),'holiday3d');
    assert.equal(gift.modelUrl,assetPath('/models/'+id+'/'+gift.id+'.glb'));
-   if(n===5){assert.equal(url.pathname,'/login');assert.equal(url.searchParams.get('campaign'),'christmas');}
+   if(n===5){assert.equal(url.pathname,'/sign-in');assert.equal(url.searchParams.get('campaign'),'christmas');}
   }
  }
 });
@@ -74,4 +74,34 @@ test('embedded host accepts versioned commands only from its configured parent a
    assert.equal(sent[0].target,brand.origin);assert.equal(sent[0].message.payload.sceneId,'lighthouse');
    bridge.dispose();send(brand.origin,parent,1,{locale:'en'});assert.deepEqual(received,['zh']);
  }finally{bridge.dispose();delete globalThis.window;delete globalThis.document;}
+});
+
+test('embedded host permits its own origin and rejects unlisted and opaque origins', async () => {
+ const { createBridge } = await import('../src/engine/bridge.ts');
+ for (const { origin, parentOrigin, accepted } of [
+   { origin: 'https://preview.example', parentOrigin: 'https://preview.example', accepted: true },
+   { origin: 'https://preview.example', parentOrigin: 'https://unlisted.invalid', accepted: false },
+   { origin: 'null', parentOrigin: 'null', accepted: false },
+ ]) {
+   const received = [], targets = [];
+   const parent = { postMessage: (_message, target) => targets.push(target) };
+   const surface = Object.assign(new EventTarget(), { parent, location: { origin } });
+   globalThis.window = surface;
+   globalThis.document = { referrer: '' };
+   const bridge = createBridge('lighthouse', { setLocale: locale => received.push(locale) });
+   try {
+     surface.dispatchEvent(Object.assign(new Event('message'), {
+       origin: parentOrigin,
+       source: parent,
+       data: { source: 'kynvio-holiday-3d', version: 1, type: 'set_locale', payload: { locale: 'zh' } },
+     }));
+     bridge.emit('ready', { webgl2: true });
+     assert.deepEqual(received, accepted ? ['zh'] : [], parentOrigin);
+     assert.deepEqual(targets, accepted ? [parentOrigin] : [], parentOrigin);
+   } finally {
+     bridge.dispose();
+     delete globalThis.window;
+     delete globalThis.document;
+   }
+ }
 });

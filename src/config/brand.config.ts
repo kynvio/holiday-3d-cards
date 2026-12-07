@@ -36,7 +36,7 @@ export function buildWorkbenchUrl({ scene, prompt, template, contentTag }: Workb
 }
 
 export function buildRewardUrl({ stamps, unlocked }: { stamps: number; unlocked: boolean }) {
-  const url = new URL(brandLink('/login?campaign=christmas'));
+  const url = new URL(brandLink('/sign-in?campaign=christmas'));
   url.searchParams.set('stamps', String(Number.isFinite(stamps) ? Math.min(6, Math.max(0, Math.trunc(stamps))) : 0));
   url.searchParams.set('unlocked', unlocked ? '1' : '0');
   return url.href;

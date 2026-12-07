@@ -87,7 +87,7 @@ github: '${brand.github}',</code></pre></details></section>
 <section class="section faqs"><h2>${local('landing.faq')}</h2><div>${faq}</div></section>
 ${id?'<section class="section"><h2>'+local('landing.more')+'</h2><div class="places">'+more+'</div></section>':''}
 </main>
-<footer><div class="pagewidth"><a class="brand" href="${brand.origin}">${site}</a><span>${local('landing.foot')}</span><nav>${scenes[featured].gifts.slice(0,5).map(g=>'<a href="'+esc(g.cta)+'">'+local(g.capabilityKey)+'</a>').join('')}<a href="${esc(brandLink('/pricing'))}">${local('nav.pricing')}</a></nav></div></footer></div>
+<footer><div class="pagewidth"><a class="brand" href="${brand.origin}">${site}</a><span>${local('landing.foot')}</span><nav>${scenes[featured].gifts.slice(0,5).map(g=>'<a href="'+esc(g.cta)+'">'+local(g.capabilityKey)+'</a>').join('')}<a href="${esc(brandLink(locale === 'zh' ? '/zh/pricing' : '/pricing'))}">${local('nav.pricing')}</a></nav></div></footer></div>
 <div id="stage" hidden></div></body></html>\n`;
   await writeFile(new URL('..'+localPath(locale,id),import.meta.url),page);
 }

@@ -9,6 +9,8 @@ interface HostCommands {
 
 export function createBridge(sceneId: SceneId, api: MountedScene, onEvent?: (ev: HolidayAnalyticsEvent) => void, commands?: HostCommands) {
   const allowed = new Set<string>(brand.allowedOrigins);
+  const selfOrigin = window.location?.origin;
+  if (selfOrigin && selfOrigin !== 'null') allowed.add(selfOrigin);
   const referrer = document.referrer ? new URL(document.referrer).origin : '';
   // After an in-frame trip the referrer is the preceding scene, even though
   // the parent did not change. Prefer the browser's immediate ancestor origin.

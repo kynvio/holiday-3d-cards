@@ -69,16 +69,16 @@ Draw calls, triangles and active splats come from the warmed 1280 × 720 opening
 
 <!-- release-metrics:start -->
 
-Build `2dbc0ad728de` · ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version) · AC power
+Build `09cef7149656` · ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version) · AC power
 
 | Scene | FPS | Draw calls | Triangles | Active splats | Light ratio | Initial gzip (B) | Errors |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Aurora Snowglobe | 59.77 | 133 | 134,827 | 9,000 | 8.01× | 471,078 | 0 |
-| Polar Express | 58.65 | 108 | 115,629 | 9,000 | 3.53× | 1,951,188 | 0 |
-| Holiday Lighthouse | 59.97 | 152 | 163,305 | 9,000 | 5.51× | 332,858 | 0 |
-| Clockwork Toy Atelier | 59.98 | 157 | 111,877 | 9,640 | 12.38× | 1,283,844 | 0 |
-| Alpine Lantern Tea House | 59.99 | 129 | 107,682 | 10,116 | 7.43× | 450,718 | 0 |
-| Midnight Rooftop Cinema | 58.78 | 110 | 116,529 | 9,000 | 4.40× | 441,637 | 0 |
+| Aurora Snowglobe | 59.99 | 133 | 134,827 | 9,000 | 7.86× | 471,116 | 0 |
+| Polar Express | 60.00 | 114 | 127,501 | 9,000 | 5.29× | 628,197 | 0 |
+| Holiday Lighthouse | 59.99 | 152 | 163,305 | 9,000 | 5.73× | 332,898 | 0 |
+| Clockwork Toy Atelier | 59.99 | 157 | 111,877 | 9,640 | 12.37× | 1,384,961 | 0 |
+| Alpine Lantern Tea House | 59.99 | 129 | 107,682 | 10,116 | 7.57× | 450,758 | 0 |
+| Midnight Rooftop Cinema | 59.65 | 132 | 135,091 | 9,000 | 4.40× | 441,677 | 0 |
 
 <!-- release-metrics:end -->
 

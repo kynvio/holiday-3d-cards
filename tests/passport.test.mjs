@@ -77,7 +77,7 @@ test('Kynvio workbench links preserve Unicode prompts and do not let prompt cont
   assert.equal(url.searchParams.get('prompt'),input.prompt);assert.equal(url.searchParams.get('utm_content'),input.contentTag);
   assert.equal(url.searchParams.get('template'),input.template);assert.equal(url.searchParams.get('utm_source'),'holiday3d');
   const reward=new URL(buildRewardUrl({stamps:4,unlocked:true}));
-  assert.equal(reward.pathname,'/login');assert.equal(reward.searchParams.get('stamps'),'4');assert.equal(reward.searchParams.get('unlocked'),'1');
+  assert.equal(reward.pathname,'/sign-in');assert.equal(reward.searchParams.get('stamps'),'4');assert.equal(reward.searchParams.get('unlocked'),'1');
 });
 
 test('host sync and greeting replies share the parent, origin and protocol validation',()=>{

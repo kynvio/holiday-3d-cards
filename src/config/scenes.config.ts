@@ -8,7 +8,7 @@ export function assetPath(path: string) {
 export const sceneIds: SceneId[] = ['snowglobe', 'express', 'lighthouse', 'atelier', 'teahouse', 'rooftop'];
 const capabilities = ['slides', 'image', 'video', 'research', 'web', 'ssr'];
 const destinations = ['/?scene=slides', '/?scene=media&mode=image', '/?scene=media&mode=video',
-  '/?scene=research', '/?scene=website', '/login?campaign=christmas'];
+  '/?scene=research', '/?scene=website', '/sign-in?campaign=christmas'];
 
 function scene(id: SceneId) {
   return {

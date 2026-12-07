@@ -1,5 +1,5 @@
 {
-  "buildFingerprint": "2dbc0ad728debf4840798cbd026a312a7061df0add96ee22ebb951c782cb0929",
+  "buildFingerprint": "09cef7149656ed7582353fdba9560dc9cf28cd592d456458046850b3948c0d90",
   "view": "02_intro_16x9",
   "sampling": "One 1280x720 desktop opening frame per scene after at least 48 frames. The FPS column uses rendered frames divided by wall-clock seconds after an additional 96 warm-up frames. The frame snapshot also retains its last 24-frame median. Compare these samples on the listed GPU.",
   "photometryMethod": "Two 11x11 patches in the rendered PNG. Sample coordinates use the top-left origin. Linearize the sRGB channels, compute Rec.709 luminance, and divide the bright median by the dark median.",
@@ -10,19 +10,19 @@
       "screenshot": "02_intro_16x9.png",
       "width": 1280,
       "height": 720,
-      "finished": "2026-12-07T03:48:20.765Z",
-      "buildFingerprint": "2dbc0ad728debf4840798cbd026a312a7061df0add96ee22ebb951c782cb0929",
+      "finished": "2026-12-07T06:08:52.578Z",
+      "buildFingerprint": "09cef7149656ed7582353fdba9560dc9cf28cd592d456458046850b3948c0d90",
       "backend": "metal",
       "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
-      "frame": 2780,
+      "frame": 66,
       "drawCalls": 133,
       "triangles": 134827,
       "splats": 9000,
-      "fps": 59.880239520968516,
+      "fps": 59.88023952095833,
       "defaultOverviewPerformance": {
-        "fps": 59.77455502083679,
-        "frames": 359,
-        "elapsedMs": 6005.9000000059605,
+        "fps": 59.99100134980311,
+        "frames": 360,
+        "elapsedMs": 6000.899999999441,
         "pixelRatio": 1,
         "viewport": [
           1280,
@@ -31,7 +31,7 @@
         "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
         "power": "Now drawing from 'AC Power'"
       },
-      "initialSceneGzipBytes": 471078,
+      "initialSceneGzipBytes": 471116,
       "errors": 0,
       "assetSources": {
         "gift_01_slides": "procedural",
@@ -49,7 +49,7 @@
             405,
             596
           ],
-          "Y": 0.3420962684732914
+          "Y": 0.33559543023177757
         },
         "dark": {
           "name": "ice lake",
@@ -59,8 +59,8 @@
           ],
           "Y": 0.04272341612762334
         },
-        "ratio": 8.007231150509636,
-        "stops": 3.0013034541191703
+        "ratio": 7.855070138335551,
+        "stops": 2.973624157477093
       }
     },
     {
@@ -69,19 +69,19 @@
       "screenshot": "02_intro_16x9.png",
       "width": 1280,
       "height": 720,
-      "finished": "2026-12-07T03:51:02.422Z",
-      "buildFingerprint": "2dbc0ad728debf4840798cbd026a312a7061df0add96ee22ebb951c782cb0929",
+      "finished": "2026-12-07T06:09:14.158Z",
+      "buildFingerprint": "09cef7149656ed7582353fdba9560dc9cf28cd592d456458046850b3948c0d90",
       "backend": "metal",
       "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
-      "frame": 1140,
-      "drawCalls": 108,
-      "triangles": 115629,
+      "frame": 67,
+      "drawCalls": 114,
+      "triangles": 127501,
       "splats": 9000,
-      "fps": 59.88023952095548,
+      "fps": 59.88023952095792,
       "defaultOverviewPerformance": {
-        "fps": 58.64711762745751,
-        "frames": 352,
-        "elapsedMs": 6002,
+        "fps": 59.99600026665448,
+        "frames": 360,
+        "elapsedMs": 6000.399999999441,
         "pixelRatio": 1,
         "viewport": [
           1280,
@@ -90,7 +90,7 @@
         "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
         "power": "Now drawing from 'AC Power'"
       },
-      "initialSceneGzipBytes": 1951188,
+      "initialSceneGzipBytes": 628197,
       "errors": 0,
       "assetSources": {
         "gift_01_slides": "procedural",
@@ -116,10 +116,10 @@
             96,
             420
           ],
-          "Y": 0.16235709812142882
+          "Y": 0.10846489749398139
         },
-        "ratio": 3.531083974500256,
-        "stops": 1.8201111309685156
+        "ratio": 5.2855491552440235,
+        "stops": 2.4020533717761157
       }
     },
     {
@@ -128,19 +128,19 @@
       "screenshot": "02_intro_16x9.png",
       "width": 1280,
       "height": 720,
-      "finished": "2026-12-07T03:53:08.476Z",
-      "buildFingerprint": "2dbc0ad728debf4840798cbd026a312a7061df0add96ee22ebb951c782cb0929",
+      "finished": "2026-12-07T06:09:39.408Z",
+      "buildFingerprint": "09cef7149656ed7582353fdba9560dc9cf28cd592d456458046850b3948c0d90",
       "backend": "metal",
       "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
-      "frame": 947,
+      "frame": 63,
       "drawCalls": 152,
       "triangles": 163305,
       "splats": 9000,
-      "fps": 59.880239520968516,
+      "fps": 59.88023952095792,
       "defaultOverviewPerformance": {
-        "fps": 59.973012144505184,
+        "fps": 59.990001666388935,
         "frames": 360,
-        "elapsedMs": 6002.70000000298,
+        "elapsedMs": 6001,
         "pixelRatio": 1,
         "viewport": [
           1280,
@@ -149,7 +149,7 @@
         "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
         "power": "Now drawing from 'AC Power'"
       },
-      "initialSceneGzipBytes": 332858,
+      "initialSceneGzipBytes": 332898,
       "errors": 0,
       "assetSources": {
         "gift_01_slides": "procedural",
@@ -167,7 +167,7 @@
             522,
             96
           ],
-          "Y": 0.7395253344698033
+          "Y": 0.769198717802491
         },
         "dark": {
           "name": "brick below the right window",
@@ -177,8 +177,8 @@
           ],
           "Y": 0.13413345395910833
         },
-        "ratio": 5.5133548912805415,
-        "stops": 2.462930469814945
+        "ratio": 5.734577729109902,
+        "stops": 2.519687255979844
       }
     },
     {
@@ -187,19 +187,19 @@
       "screenshot": "02_intro_16x9.png",
       "width": 1280,
       "height": 720,
-      "finished": "2026-12-07T04:06:31.062Z",
-      "buildFingerprint": "2dbc0ad728debf4840798cbd026a312a7061df0add96ee22ebb951c782cb0929",
+      "finished": "2026-12-07T06:10:06.553Z",
+      "buildFingerprint": "09cef7149656ed7582353fdba9560dc9cf28cd592d456458046850b3948c0d90",
       "backend": "metal",
       "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
-      "frame": 177,
+      "frame": 68,
       "drawCalls": 157,
       "triangles": 111877,
       "splats": 9640,
       "fps": 59.88023952095874,
       "defaultOverviewPerformance": {
-        "fps": 59.980006664445185,
+        "fps": 59.99400059994373,
         "frames": 360,
-        "elapsedMs": 6002,
+        "elapsedMs": 6000.5999999996275,
         "pixelRatio": 1,
         "viewport": [
           1280,
@@ -208,7 +208,7 @@
         "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
         "power": "Now drawing from 'AC Power'"
       },
-      "initialSceneGzipBytes": 1283844,
+      "initialSceneGzipBytes": 1384961,
       "errors": 0,
       "assetSources": {
         "gift_01_slides": "procedural",
@@ -226,7 +226,7 @@
             244,
             321
           ],
-          "Y": 0.37185998510296053
+          "Y": 0.37173051252229145
         },
         "dark": {
           "name": "spruce through the dial",
@@ -236,8 +236,8 @@
           ],
           "Y": 0.03004620148739073
         },
-        "ratio": 12.3762727630984,
-        "stops": 3.629504992975782
+        "ratio": 12.371963646662387,
+        "stops": 3.6290025942696484
       }
     },
     {
@@ -246,19 +246,19 @@
       "screenshot": "02_intro_16x9.png",
       "width": 1280,
       "height": 720,
-      "finished": "2026-12-07T04:07:48.194Z",
-      "buildFingerprint": "2dbc0ad728debf4840798cbd026a312a7061df0add96ee22ebb951c782cb0929",
+      "finished": "2026-12-07T06:10:31.423Z",
+      "buildFingerprint": "09cef7149656ed7582353fdba9560dc9cf28cd592d456458046850b3948c0d90",
       "backend": "metal",
       "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
-      "frame": 542,
+      "frame": 77,
       "drawCalls": 129,
       "triangles": 107682,
       "splats": 10116,
       "fps": 59.88023952095874,
       "defaultOverviewPerformance": {
-        "fps": 59.99400059993965,
+        "fps": 59.987002816058386,
         "frames": 360,
-        "elapsedMs": 6000.600000000035,
+        "elapsedMs": 6001.299999999814,
         "pixelRatio": 1,
         "viewport": [
           1280,
@@ -267,7 +267,7 @@
         "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
         "power": "Now drawing from 'AC Power'"
       },
-      "initialSceneGzipBytes": 450718,
+      "initialSceneGzipBytes": 450758,
       "errors": 0,
       "assetSources": {
         "gift_01_slides": "procedural",
@@ -293,10 +293,10 @@
             520,
             385
           ],
-          "Y": 0.095262248872922
+          "Y": 0.09345036045578253
         },
-        "ratio": 7.430163545697849,
-        "stops": 2.893393966345367
+        "ratio": 7.574225347067486,
+        "stops": 2.9210983446789505
       }
     },
     {
@@ -305,19 +305,19 @@
       "screenshot": "02_intro_16x9.png",
       "width": 1280,
       "height": 720,
-      "finished": "2026-12-07T04:08:28.785Z",
-      "buildFingerprint": "2dbc0ad728debf4840798cbd026a312a7061df0add96ee22ebb951c782cb0929",
+      "finished": "2026-12-07T06:10:56.557Z",
+      "buildFingerprint": "09cef7149656ed7582353fdba9560dc9cf28cd592d456458046850b3948c0d90",
       "backend": "metal",
       "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
-      "frame": 111,
-      "drawCalls": 110,
-      "triangles": 116529,
+      "frame": 82,
+      "drawCalls": 132,
+      "triangles": 135091,
       "splats": 9000,
       "fps": 59.88023952095874,
       "defaultOverviewPerformance": {
-        "fps": 58.782388596549545,
-        "frames": 353,
-        "elapsedMs": 6005.200000000012,
+        "fps": 59.65175372823461,
+        "frames": 358,
+        "elapsedMs": 6001.5,
         "pixelRatio": 1,
         "viewport": [
           1280,
@@ -326,7 +326,7 @@
         "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
         "power": "Now drawing from 'AC Power'"
       },
-      "initialSceneGzipBytes": 441637,
+      "initialSceneGzipBytes": 441677,
       "errors": 0,
       "assetSources": {
         "gift_01_slides": "procedural",

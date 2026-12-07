@@ -133,7 +133,9 @@ Do **not** import `three` or `@sparkjsdev/spark` into your main app bundle. Rend
 </script>
 ```
 
+Staging and test deployments mounted on the same origin as their parent page automatically allow same-origin `iframe` `postMessage` communication without listing test domains in the public repository.
+
 Main-site workbench links emitted by the 36 collectible cards follow:
 
 - `https://kynvioai.com/?utm_source=holiday3d&scene=<slides|media|research|website>&prompt=<encoded>&template=<id>&utm_content=<scene>_<gift>` (plus `&mode=<image|video>` when `scene=media`)
-- Reward CTA: `https://kynvioai.com/login?campaign=christmas&utm_source=holiday3d&stamps=<0..6>&unlocked=<0|1>`
+- Reward CTA: `https://kynvioai.com/sign-in?campaign=christmas&utm_source=holiday3d&stamps=<0..6>&unlocked=<0|1>`

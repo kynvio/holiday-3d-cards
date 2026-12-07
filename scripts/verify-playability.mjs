@@ -135,7 +135,7 @@ try{
   for(const b of await effects.all())await b.click();
   assert.deepEqual(await effects.evaluateAll(els=>els.map(b=>b.getAttribute('aria-pressed'))),['true','true']);
   const reward=new URL(await frame.locator('.hud-passport-foot a').getAttribute('href'));
-  assert.equal(reward.pathname,'/login');assert.equal(reward.searchParams.get('stamps'),'3');
+  assert.equal(reward.pathname,'/sign-in');assert.equal(reward.searchParams.get('stamps'),'3');
   await clickTrackedLink(frame.locator('.hud-passport-foot a'));
   await close();
   await child().evaluate(()=>window.__kynvioQA.setCameraPreset('exterior'));
