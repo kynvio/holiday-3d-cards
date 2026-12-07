@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "scenes": {
+    "snowglobe": {},
+    "express": {},
+    "lighthouse": {},
+    "atelier": {},
+    "teahouse": {},
+    "rooftop": {}
+  }
+}

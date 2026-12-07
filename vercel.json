@@ -1,0 +1,24 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {"source":"/christmas","destination":"/"},
+    {"source":"/zh/christmas","destination":"/zh/"},
+    {"source":"/christmas/:scene(snowglobe|express|lighthouse|atelier|teahouse|rooftop)","destination":"/:scene"},
+    {"source":"/zh/christmas/:scene(snowglobe|express|lighthouse|atelier|teahouse|rooftop)","destination":"/zh/:scene"},
+    {"source":"/christmas/assets/:path*","destination":"/assets/:path*"},
+    {"source":"/christmas/covers/:path*","destination":"/covers/:path*"},
+    {"source":"/christmas/models/:path*","destination":"/models/:path*"},
+    {"source":"/christmas/holiday-mark.svg","destination":"/holiday-mark.svg"},
+    {"source":"/christmas/sitemap.xml","destination":"/sitemap.xml"},
+    {"source":"/christmas/THIRD_PARTY_NOTICES.txt","destination":"/THIRD_PARTY_NOTICES.txt"}
+  ],
+  "headers": [
+    {"source":"/assets/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=31536000, immutable"}]},
+    {"source":"/christmas/assets/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=31536000, immutable"}]},
+    {"source":"/covers/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=86400, stale-while-revalidate=604800"}]},
+    {"source":"/christmas/covers/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=86400, stale-while-revalidate=604800"}]},
+    {"source":"/models/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=0, must-revalidate"}]},
+    {"source":"/christmas/models/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=0, must-revalidate"}]},
+    {"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]}
+  ]
+}

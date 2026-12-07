@@ -1,0 +1,4 @@
+/* A passenger's open souvenir card returns with them when they re-enter the saloon. */
+.holiday-stage.express-exterior .hud-collectible {
+  display: none;
+}

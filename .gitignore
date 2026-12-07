@@ -1,0 +1,13 @@
+node_modules/
+dist/
+artifacts/
+raw-models/
+.vercel/
+.DS[_]Store
+.env*
+*.log
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
